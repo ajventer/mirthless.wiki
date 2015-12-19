@@ -1,1 +1,1 @@
-1. https://youtu.be/9mXJWZqkJ7k - NPC Editor Demo
+1. [NPC Editor Demo](https://youtu.be/9mXJWZqkJ7k)
